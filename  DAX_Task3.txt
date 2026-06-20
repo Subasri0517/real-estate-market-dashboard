@@ -1,0 +1,5 @@
+Average Price = AVERAGE(RealEstate[Price])
+Average Rent = AVERAGE(RealEstate[Rent])
+Price per Sqft = DIVIDE(SUM(RealEstate[Price]), SUM(RealEstate[Size_sqft]), 0)
+Total Properties = COUNT(RealEstate[PropertyID])
+Rental Yield % = DIVIDE(SUM(RealEstate[Rent])*12, SUM(RealEstate[Price]), 0) * 100
